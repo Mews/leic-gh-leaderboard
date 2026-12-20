@@ -72,7 +72,7 @@
         "followers": 0,
         "repos": 5,
         "prs": 0,
-        "commits": 275,
+        "commits": 246,
         "top5repos": [
             {
                 "name": "Nutricode",
@@ -99,7 +99,7 @@
     {
         "username": "m1ke26",
         "stars": 0,
-        "followers": 6,
+        "followers": 7,
         "repos": 6,
         "prs": 0,
         "commits": 109,
@@ -262,7 +262,7 @@
         "followers": 0,
         "repos": 0,
         "prs": 4,
-        "commits": 5,
+        "commits": 2,
         "top5repos": []
     },
     {
@@ -280,7 +280,7 @@
         "followers": 0,
         "repos": 0,
         "prs": 0,
-        "commits": 7,
+        "commits": 4,
         "top5repos": []
     },
     {
@@ -389,7 +389,7 @@
         "followers": 1,
         "repos": 1,
         "prs": 0,
-        "commits": 1,
+        "commits": 10,
         "top5repos": [
             {
                 "name": "rc-projetinho-de-grupinho-2",
@@ -458,7 +458,7 @@
         "followers": 3,
         "repos": 8,
         "prs": 8,
-        "commits": 197,
+        "commits": 174,
         "top5repos": [
             {
                 "name": "Compiler-Register-Allocation-Algorithms",
@@ -488,7 +488,7 @@
         "followers": 23,
         "repos": 7,
         "prs": 29,
-        "commits": 567,
+        "commits": 545,
         "top5repos": [
             {
                 "name": "Aqua-Ignis",
@@ -518,7 +518,7 @@
         "followers": 6,
         "repos": 11,
         "prs": 13,
-        "commits": 373,
+        "commits": 359,
         "top5repos": [
             {
                 "name": "workshop_git",
@@ -547,7 +547,7 @@
         "stars": 0,
         "followers": 3,
         "repos": 1,
-        "prs": 0,
+        "prs": 1,
         "commits": 16,
         "top5repos": [
             {
@@ -561,8 +561,8 @@
         "stars": 1,
         "followers": 2,
         "repos": 16,
-        "prs": 0,
-        "commits": 163,
+        "prs": 1,
+        "commits": 212,
         "top5repos": [
             {
                 "name": "DA-25-26-T2-P2",
@@ -592,7 +592,7 @@
         "followers": 4,
         "repos": 2,
         "prs": 9,
-        "commits": 145,
+        "commits": 144,
         "top5repos": [
             {
                 "name": "fruit-catcher-ldts",
@@ -648,36 +648,6 @@
             },
             {
                 "name": "edmonds-karp-project",
-                "stargazerCount": 0
-            }
-        ]
-    },
-    {
-        "username": "GuiPinho07",
-        "stars": 0,
-        "followers": 0,
-        "repos": 7,
-        "prs": 3,
-        "commits": 110,
-        "top5repos": [
-            {
-                "name": "MyFirstApp_ES_GP",
-                "stargazerCount": 0
-            },
-            {
-                "name": "GP_Website",
-                "stargazerCount": 0
-            },
-            {
-                "name": "NoGYM",
-                "stargazerCount": 0
-            },
-            {
-                "name": "GymAdministrationSystem",
-                "stargazerCount": 0
-            },
-            {
-                "name": "SpaceInvaders",
                 "stargazerCount": 0
             }
         ]
@@ -765,7 +735,7 @@
         "followers": 0,
         "repos": 7,
         "prs": 8,
-        "commits": 230,
+        "commits": 221,
         "top5repos": [
             {
                 "name": "FEUP-PROG-proj",
@@ -795,7 +765,7 @@
         "followers": 0,
         "repos": 5,
         "prs": 5,
-        "commits": 94,
+        "commits": 86,
         "top5repos": [
             {
                 "name": "DA_Project2",
@@ -901,7 +871,7 @@
         "followers": 0,
         "repos": 6,
         "prs": 0,
-        "commits": 71,
+        "commits": 69,
         "top5repos": [
             {
                 "name": "adwallet",
@@ -1032,8 +1002,8 @@
         "stars": 0,
         "followers": 0,
         "repos": 4,
-        "prs": 19,
-        "commits": 53,
+        "prs": 20,
+        "commits": 54,
         "top5repos": [
             {
                 "name": "Trabalho",
@@ -1126,14 +1096,10 @@
         "followers": 0,
         "repos": 10,
         "prs": 2,
-        "commits": 307,
+        "commits": 51,
         "top5repos": [
             {
                 "name": "EngineHER",
-                "stargazerCount": 0
-            },
-            {
-                "name": "personal-website",
                 "stargazerCount": 0
             },
             {
@@ -1146,6 +1112,10 @@
             },
             {
                 "name": "compline",
+                "stargazerCount": 0
+            },
+            {
+                "name": "franciscocascalheira.github.io",
                 "stargazerCount": 0
             }
         ]
@@ -1330,7 +1300,7 @@
         "followers": 3,
         "repos": 3,
         "prs": 0,
-        "commits": 234,
+        "commits": 236,
         "top5repos": [
             {
                 "name": "RC-aulas",
@@ -1454,7 +1424,7 @@
     {
         "username": "Kraknes",
         "stars": 0,
-        "followers": 2,
+        "followers": 1,
         "repos": 19,
         "prs": 1,
         "commits": 9,
@@ -1501,7 +1471,7 @@
         "followers": 7,
         "repos": 8,
         "prs": 35,
-        "commits": 255,
+        "commits": 253,
         "top5repos": [
             {
                 "name": "CrossyRoad-LDTS",
@@ -1531,7 +1501,7 @@
         "followers": 38,
         "repos": 7,
         "prs": 120,
-        "commits": 893,
+        "commits": 892,
         "top5repos": [
             {
                 "name": "cf_ai_eic-assistant",
@@ -1583,7 +1553,7 @@
         "followers": 0,
         "repos": 4,
         "prs": 3,
-        "commits": 105,
+        "commits": 104,
         "top5repos": [
             {
                 "name": "aimlabs-minix",
@@ -1609,7 +1579,7 @@
         "followers": 5,
         "repos": 4,
         "prs": 9,
-        "commits": 110,
+        "commits": 108,
         "top5repos": [
             {
                 "name": "Scientific-Conference-Organization-Tool",
@@ -1631,7 +1601,7 @@
     },
     {
         "username": "aribeirorocha",
-        "stars": 0,
+        "stars": 1,
         "followers": 2,
         "repos": 8,
         "prs": 3,
@@ -1639,7 +1609,7 @@
         "top5repos": [
             {
                 "name": "image-editor-cpp",
-                "stargazerCount": 0
+                "stargazerCount": 1
             },
             {
                 "name": "scot-reviewer-assignment",
@@ -1720,15 +1690,15 @@
     },
     {
         "username": "lourencopaco",
-        "stars": 0,
+        "stars": 1,
         "followers": 6,
-        "repos": 3,
-        "prs": 0,
-        "commits": 0,
+        "repos": 6,
+        "prs": 4,
+        "commits": 31,
         "top5repos": [
             {
                 "name": "Royal-Tactician",
-                "stargazerCount": 0
+                "stargazerCount": 1
             },
             {
                 "name": "LCOM",
@@ -1737,13 +1707,21 @@
             {
                 "name": "TPC-3",
                 "stargazerCount": 0
+            },
+            {
+                "name": "LDTS-Zombie-Dungeon",
+                "stargazerCount": 0
+            },
+            {
+                "name": "ESOF-Ripple-Up",
+                "stargazerCount": 0
             }
         ]
     },
     {
         "username": "david-gomes14",
         "stars": 0,
-        "followers": 11,
+        "followers": 12,
         "repos": 5,
         "prs": 19,
         "commits": 173,
@@ -1773,10 +1751,10 @@
     {
         "username": "edus4506",
         "stars": 0,
-        "followers": 12,
-        "repos": 9,
+        "followers": 14,
+        "repos": 11,
         "prs": 15,
-        "commits": 300,
+        "commits": 324,
         "top5repos": [
             {
                 "name": "Mini-Paint",
@@ -1851,10 +1829,10 @@
     {
         "username": "DiogoSantos1207",
         "stars": 0,
-        "followers": 1,
+        "followers": 2,
         "repos": 4,
         "prs": 2,
-        "commits": 47,
+        "commits": 48,
         "top5repos": [
             {
                 "name": "network-anomaly-detection",
@@ -1878,9 +1856,9 @@
         "username": "GoncaloRibeiro1",
         "stars": 0,
         "followers": 2,
-        "repos": 2,
+        "repos": 3,
         "prs": 5,
-        "commits": 44,
+        "commits": 45,
         "top5repos": [
             {
                 "name": "GoncaloRibeiro1",
@@ -1888,6 +1866,10 @@
             },
             {
                 "name": "WhereTo",
+                "stargazerCount": 0
+            },
+            {
+                "name": "GoncaloRibeiro1-Ze-Miguel-WWE-Budokai",
                 "stargazerCount": 0
             }
         ]
@@ -1936,7 +1918,7 @@
     {
         "username": "diogoperez17",
         "stars": 0,
-        "followers": 0,
+        "followers": 1,
         "repos": 1,
         "prs": 0,
         "commits": 2,
@@ -2180,7 +2162,7 @@
         "followers": 0,
         "repos": 7,
         "prs": 6,
-        "commits": 174,
+        "commits": 197,
         "top5repos": [
             {
                 "name": "CompilerRegisterAllocationProject",
@@ -2207,10 +2189,10 @@
     {
         "username": "rodrgds",
         "stars": 72,
-        "followers": 42,
-        "repos": 111,
-        "prs": 226,
-        "commits": 10405,
+        "followers": 43,
+        "repos": 113,
+        "prs": 227,
+        "commits": 10750,
         "top5repos": [
             {
                 "name": "productplate",
@@ -2356,7 +2338,7 @@
         "followers": 4,
         "repos": 2,
         "prs": 4,
-        "commits": 42,
+        "commits": 53,
         "top5repos": [
             {
                 "name": "referenciaSqlCarlos.github.io",
@@ -2380,10 +2362,10 @@
     {
         "username": "JulliaFernandes",
         "stars": 3,
-        "followers": 89,
+        "followers": 87,
         "repos": 65,
         "prs": 26,
-        "commits": 39,
+        "commits": 35,
         "top5repos": [
             {
                 "name": "LabirintoRecorrente",
@@ -2459,7 +2441,7 @@
         "followers": 10,
         "repos": 7,
         "prs": 1,
-        "commits": 237,
+        "commits": 219,
         "top5repos": [
             {
                 "name": "ProgramationsProject_",
@@ -2507,7 +2489,7 @@
         "followers": 3,
         "repos": 1,
         "prs": 0,
-        "commits": 91,
+        "commits": 69,
         "top5repos": [
             {
                 "name": "ICEBREAKER",
@@ -2521,7 +2503,7 @@
         "followers": 5,
         "repos": 1,
         "prs": 0,
-        "commits": 80,
+        "commits": 72,
         "top5repos": [
             {
                 "name": "Esof-first-app",
@@ -2533,13 +2515,21 @@
         "username": "rogerio06barbosa",
         "stars": 1,
         "followers": 7,
-        "repos": 1,
+        "repos": 3,
         "prs": 1,
-        "commits": 3,
+        "commits": 6,
         "top5repos": [
             {
                 "name": "FitNotesViewer",
                 "stargazerCount": 1
+            },
+            {
+                "name": "scrim-image-processor",
+                "stargazerCount": 0
+            },
+            {
+                "name": "media-catalog-database",
+                "stargazerCount": 0
             }
         ]
     },
@@ -2589,8 +2579,8 @@
         "stars": 0,
         "followers": 0,
         "repos": 6,
-        "prs": 31,
-        "commits": 204,
+        "prs": 34,
+        "commits": 249,
         "top5repos": [
             {
                 "name": "tiagoanoliveira",
@@ -2632,12 +2622,16 @@
         "username": "TiagoCunhaFEUP",
         "stars": 0,
         "followers": 0,
-        "repos": 1,
+        "repos": 2,
         "prs": 0,
-        "commits": 3,
+        "commits": 22,
         "top5repos": [
             {
                 "name": "tpc3-acceptance-test",
+                "stargazerCount": 0
+            },
+            {
+                "name": "FEUP-RC-2026",
                 "stargazerCount": 0
             }
         ]
@@ -2814,9 +2808,9 @@
         "username": "franciscoclou",
         "stars": 7,
         "followers": 4,
-        "repos": 4,
+        "repos": 5,
         "prs": 0,
-        "commits": 163,
+        "commits": 242,
         "top5repos": [
             {
                 "name": "shadowfight2-vita",
@@ -2832,6 +2826,10 @@
             },
             {
                 "name": "RCOM",
+                "stargazerCount": 0
+            },
+            {
+                "name": "vector-vita",
                 "stargazerCount": 0
             }
         ]
@@ -2854,9 +2852,9 @@
         "username": "rodrigo-roque",
         "stars": 0,
         "followers": 3,
-        "repos": 2,
+        "repos": 4,
         "prs": 0,
-        "commits": 25,
+        "commits": 31,
         "top5repos": [
             {
                 "name": "prog",
@@ -2864,6 +2862,14 @@
             },
             {
                 "name": "es-tpc3",
+                "stargazerCount": 0
+            },
+            {
+                "name": "buzz",
+                "stargazerCount": 0
+            },
+            {
+                "name": "buzz-challenge",
                 "stargazerCount": 0
             }
         ]
@@ -2883,7 +2889,7 @@
         "followers": 0,
         "repos": 3,
         "prs": 7,
-        "commits": 10,
+        "commits": 11,
         "top5repos": [
             {
                 "name": "todo",
@@ -2984,7 +2990,7 @@
         "followers": 3,
         "repos": 1,
         "prs": 2,
-        "commits": 0,
+        "commits": 3,
         "top5repos": [
             {
                 "name": "Museu-Nacional-Soares-Dos-Reis-Database",
@@ -2998,7 +3004,7 @@
         "followers": 4,
         "repos": 3,
         "prs": 0,
-        "commits": 4,
+        "commits": 8,
         "top5repos": [
             {
                 "name": "SpaceRace",
@@ -3043,7 +3049,7 @@
         "followers": 7,
         "repos": 16,
         "prs": 0,
-        "commits": 105,
+        "commits": 106,
         "top5repos": [
             {
                 "name": "DeliveryTruckPalletOptimization",
@@ -3154,7 +3160,7 @@
         "followers": 7,
         "repos": 3,
         "prs": 0,
-        "commits": 523,
+        "commits": 488,
         "top5repos": [
             {
                 "name": "Cidade-Alerta",
@@ -3321,7 +3327,7 @@
         "followers": 0,
         "repos": 7,
         "prs": 0,
-        "commits": 111,
+        "commits": 103,
         "top5repos": [
             {
                 "name": "SO",
@@ -3413,7 +3419,7 @@
         "followers": 6,
         "repos": 12,
         "prs": 1,
-        "commits": 175,
+        "commits": 173,
         "top5repos": [
             {
                 "name": "WeatherPrevision_EBEC",
@@ -3443,7 +3449,7 @@
         "followers": 5,
         "repos": 10,
         "prs": 0,
-        "commits": 484,
+        "commits": 462,
         "top5repos": [
             {
                 "name": "WeatherPrevisionApp",
@@ -3473,7 +3479,7 @@
         "followers": 8,
         "repos": 12,
         "prs": 0,
-        "commits": 440,
+        "commits": 428,
         "top5repos": [
             {
                 "name": "Automata",
@@ -3503,7 +3509,7 @@
         "followers": 9,
         "repos": 14,
         "prs": 0,
-        "commits": 452,
+        "commits": 443,
         "top5repos": [
             {
                 "name": "RCOM26-FirstProject",
@@ -3642,7 +3648,7 @@
         "followers": 2,
         "repos": 9,
         "prs": 75,
-        "commits": 622,
+        "commits": 610,
         "top5repos": [
             {
                 "name": "LDTS-GetCooked",
@@ -3672,7 +3678,7 @@
         "followers": 6,
         "repos": 14,
         "prs": 91,
-        "commits": 599,
+        "commits": 556,
         "top5repos": [
             {
                 "name": "RISC-V-CPU",
@@ -3702,7 +3708,7 @@
         "followers": 4,
         "repos": 4,
         "prs": 75,
-        "commits": 404,
+        "commits": 369,
         "top5repos": [
             {
                 "name": "RISC-V-CPU",
@@ -3772,7 +3778,7 @@
         "followers": 4,
         "repos": 16,
         "prs": 26,
-        "commits": 1066,
+        "commits": 1064,
         "top5repos": [
             {
                 "name": "Bob_The_Destructor",
@@ -3831,8 +3837,8 @@
         "stars": 0,
         "followers": 15,
         "repos": 8,
-        "prs": 35,
-        "commits": 488,
+        "prs": 36,
+        "commits": 463,
         "top5repos": [
             {
                 "name": "workshop-python",
@@ -3859,10 +3865,10 @@
     {
         "username": "Isaac3105",
         "stars": 2,
-        "followers": 36,
+        "followers": 34,
         "repos": 11,
         "prs": 25,
-        "commits": 673,
+        "commits": 650,
         "top5repos": [
             {
                 "name": "Bad-IceCream-PyGame",
@@ -3936,7 +3942,7 @@
         "followers": 2,
         "repos": 2,
         "prs": 9,
-        "commits": 157,
+        "commits": 146,
         "top5repos": [
             {
                 "name": "ESOF_TPC3",
@@ -4009,7 +4015,7 @@
         "followers": 8,
         "repos": 10,
         "prs": 10,
-        "commits": 375,
+        "commits": 382,
         "top5repos": [
             {
                 "name": "bpfetcher",
@@ -4035,15 +4041,15 @@
     },
     {
         "username": "Mews",
-        "stars": 102,
+        "stars": 103,
         "followers": 25,
         "repos": 29,
         "prs": 90,
-        "commits": 913,
+        "commits": 891,
         "top5repos": [
             {
                 "name": "pyrobloxbot",
-                "stargazerCount": 36
+                "stargazerCount": 37
             },
             {
                 "name": "spotify-lyrics",
@@ -4155,9 +4161,9 @@
         "username": "danielramaa",
         "stars": 4,
         "followers": 27,
-        "repos": 6,
-        "prs": 64,
-        "commits": 612,
+        "repos": 7,
+        "prs": 71,
+        "commits": 640,
         "top5repos": [
             {
                 "name": "vole",
@@ -4228,7 +4234,7 @@
     {
         "username": "jlage24",
         "stars": 0,
-        "followers": 4,
+        "followers": 7,
         "repos": 10,
         "prs": 44,
         "commits": 566,
@@ -4258,10 +4264,10 @@
     {
         "username": "Torraoo",
         "stars": 0,
-        "followers": 3,
+        "followers": 4,
         "repos": 5,
         "prs": 3,
-        "commits": 131,
+        "commits": 129,
         "top5repos": [
             {
                 "name": "TPC3_mobile_app_Alteration",
@@ -4442,8 +4448,8 @@
         "stars": 0,
         "followers": 15,
         "repos": 8,
-        "prs": 5,
-        "commits": 304,
+        "prs": 6,
+        "commits": 299,
         "top5repos": [
             {
                 "name": "Project_cpp",
@@ -4473,7 +4479,7 @@
         "followers": 11,
         "repos": 6,
         "prs": 10,
-        "commits": 126,
+        "commits": 125,
         "top5repos": [
             {
                 "name": "Project1_DA",
@@ -4634,16 +4640,12 @@
     },
     {
         "username": "putridpunk",
-        "stars": 1,
-        "followers": 4,
-        "repos": 10,
+        "stars": 0,
+        "followers": 5,
+        "repos": 8,
         "prs": 25,
-        "commits": 368,
+        "commits": 408,
         "top5repos": [
-            {
-                "name": "JurisIndex",
-                "stargazerCount": 1
-            },
             {
                 "name": "RCOM",
                 "stargazerCount": 0
@@ -4658,6 +4660,10 @@
             },
             {
                 "name": "putridpunk",
+                "stargazerCount": 0
+            },
+            {
+                "name": "AI-Corner",
                 "stargazerCount": 0
             }
         ]
@@ -4682,7 +4688,7 @@
         "followers": 12,
         "repos": 1,
         "prs": 20,
-        "commits": 65,
+        "commits": 63,
         "top5repos": [
             {
                 "name": "AugustoVSoares",
@@ -4705,7 +4711,7 @@
         "followers": 30,
         "repos": 22,
         "prs": 22,
-        "commits": 898,
+        "commits": 873,
         "top5repos": [
             {
                 "name": "LDTS-Bob-The-Destructor",
@@ -4732,10 +4738,10 @@
     {
         "username": "dab1d",
         "stars": 2,
-        "followers": 20,
-        "repos": 12,
-        "prs": 122,
-        "commits": 929,
+        "followers": 21,
+        "repos": 13,
+        "prs": 123,
+        "commits": 924,
         "top5repos": [
             {
                 "name": "CrossyRoad-LDTS",
@@ -4764,8 +4770,8 @@
         "stars": 18,
         "followers": 62,
         "repos": 53,
-        "prs": 269,
-        "commits": 3042,
+        "prs": 272,
+        "commits": 2964,
         "top5repos": [
             {
                 "name": "capstone-project-template",
